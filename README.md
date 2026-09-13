@@ -1,116 +1,247 @@
-# 💫 About Me:
-<p align="center">
-  <img src="https://readme-typing-svg.vercel.app?font=Fira+Code&pause=1000&color=3F8EFC&center=true&vCenter=true&width=435&lines=Hello+there%2C+I+am+Kamrul+Hasan;I+am+a+Flutter+Developer" alt="Typing SVG" />
-</p>
-
+# 👋 Md Kamrul Hasan
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding GIF">
+  <img src="https://readme-typing-svg.vercel.app?font=Fira+Code&size=22&pause=900&color=3F8EFC&center=true&vCenter=true&width=650&lines=Software+Engineer;Flutter+Developer;Mobile+Application+Developer;Building+Scalable+Digital+Products" alt="Typing SVG" />
 </p>
-
-## 👨‍💻 About Me
--  Experienced Flutter Developer with strong focus on building efficient cross-platform mobile applications
--  Passionate about clean architecture, state management solutions, and performance optimization
--  Dedicated to creating intuitive user interfaces with seamless user experiences
--  Continuous learner, always exploring new technologies and development methodologies
 
 <p align="center">
-  <a href="mailto:hasankamrulhp@gmail.com"><img src="https://img.shields.io/badge/Email-hasankamrulhp%40gmail.com-blue?style=flat-square&logo=gmail"></a>
-</p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/kamrul-hasan-b71191272/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Kamrul's LinkedIn" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=100025356551927" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Kamrul's Facebook" height="30" width="40" /></a>
-<a href="https://www.instagram.com/mohammad_kamrul_has_an/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Kamrul's Instagram" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/Kamrul_00" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Kamrul's Codeforces" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/hasankamrulhp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="Kamrul's HackerRank" height="30" width="40" /></a>
-</p>
-
-## 🛠️ My Skills
-
-### Programming Languages
-<p align="left"> 
-  <a href="https://dart.dev/" target="_blank"> 
-    <img alt="Dart" src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white"/>
+  <a href="mailto:hasankamrulhp@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" alt="Email" />
   </a>
-  <a href="https://www.cprogramming.com/" target="_blank"> 
-    <img alt="C" src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
-  </a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank"> 
-    <img alt="C++" src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  </a> 
-  <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Kamrul-Hasan-2">
+    <img src="https://cdn.simpleicons.org/github/181717" width="30" alt="GitHub" />
   </a>
-</p>
-
-### Technologies
-<p align="left">
-  <a href="https://flutter.dev/" target="_blank"> 
-   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white">
-  </a> 
-  <a href="https://restfulapi.net/" target="_blank">
-    <img alt="REST API" src="https://img.shields.io/badge/REST%20API-FF5733?style=for-the-badge&logo=api&logoColor=white">
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/kamrul-hasan-b71191272/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="30" alt="LinkedIn" />
   </a>
-  <a href="https://pub.dev/packages/get" target="_blank"> 
-    <img alt="GetX" src="https://img.shields.io/badge/GetX-%23121011.svg?style=for-the-badge&logo=getx&logoColor=white">
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/profile.php?id=100025356551927">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="30" alt="Facebook" />
   </a>
-  <a href="https://firebase.google.com/" target="_blank">
-    <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/mohammad_kamrul_has_an/">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="30" alt="Instagram" />
   </a>
-  <a href="https://developers.google.com/maps" target="_blank"> 
-    <img alt="Google Maps" src="https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=google%20maps&logoColor=white"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/Kamrul_00">
+    <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="30" alt="Codeforces" />
   </a>
-  <a href="https://analytics.google.com/" target="_blank">
-    <img alt="Google Analytics" src="https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=google%20analytics&logoColor=white"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank"> 
-    <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/hasankamrulhp">
+    <img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="30" alt="HackerRank" />
   </a>
 </p>
 
-### Tools
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank">
-    <img alt="Git" src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://developer.android.com/studio" target="_blank"> 
-    <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white"/>
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank"> 
-    <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  </a>
-  <a href="https://www.postman.com/" target="_blank"> 
-    <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  </a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="85%" />
 </p>
 
-### Others/Activities
-<p align="left">
-  <a href="#" target="_blank">
-    <img alt="Competitive Programming" src="https://img.shields.io/badge/Competitive%20Programming-FFA116?style=for-the-badge&logo=codecademy&logoColor=white"/>
-  </a>
+<p align="center">
+  <b>Software Engineer • Flutter Developer • 3+ Years Experience</b>
 </p>
 
-# 📊 GitHub Stats:
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-  <img style="width: 45%" src="https://github-readme-stats.vercel.app/api?username=Kamrul-Hasan-2&theme=radical&hide_border=false&include_all_commits=true&count_private=false" />
-  <img style="width: 45%" src="https://github-readme-streak-stats.herokuapp.com/?user=Kamrul-Hasan-2&theme=radical&hide_border=false" />
-</div>
+---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamrul-Hasan-2&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
-</div>
+## 🧑‍💻 About Me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Kamrul-Hasan-2&limit=5&theme=radical&combine_all_yearly_contributions=true)
+Software Engineer specializing in **Flutter** with 2+ years of experience building scalable and feature-rich mobile applications.
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kamrul-Hasan-2&style=flat-square&color=blueviolet" alt="Profile Views" />
-</div>
+Focused on **clean architecture, state management, REST API integration, Firebase, payment systems, backend development, and performance optimization**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,go,mysql,python,cpp,c,git,github,postman,androidstudio,vscode" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Riverpod-State%20Management-3F8EFC?style=flat-square" />
+  <img src="https://img.shields.io/badge/GetX-State%20Management-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Clean%20Architecture-222222?style=flat-square" />
+  <img src="https://img.shields.io/badge/MVVM-4CAF50?style=flat-square" />
+  <img src="https://img.shields.io/badge/SSLCommerz-Payment-0A66C2?style=flat-square" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### 🏢 HR Management System
+
+**Flutter · Riverpod · SSLCommerz**
+
+Employee management platform for onboarding, attendance and payroll.
+
+**Features**
+
+* Employee onboarding
+* Attendance & payroll
+* RBAC
+* SSLCommerz integration
+* Clean Architecture
+* Reusable Riverpod providers
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🏥 Patient Booking System
+
+**Flutter · Riverpod · REST API**
+
+Healthcare appointment platform with real-time scheduling.
+
+**Features**
+
+* Real-time appointment slots
+* Patient booking
+* Secure payments
+* REST API integration
+* Riverpod state management
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### ❤️ Health Campaign System
+
+**Flutter · Riverpod · SSLCommerz**
+
+Healthcare campaign and outreach platform serving **5K+ users**.
+
+**Features**
+
+* Campaign management
+* 5K+ user outreach
+* Donation & payment flows
+* Firebase integration
+* Riverpod state management
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🛒 BDStall
+
+**Flutter · REST API · Firebase**
+
+Multi-seller B2B/B2C eCommerce application with **50K+ downloads**.
+
+**Features**
+
+* Product search & filtering
+* Online ordering & payments
+* Order tracking
+* Seller dashboard
+* 3PL delivery integration
+* Firebase Analytics & Crashlytics
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🤖 IDFlame
+
+**Flutter · AI / ML**
+
+AI-powered attendance and identity verification system.
+
+**Features**
+
+* Face detection
+* Face recognition
+* Real-time camera verification
+* Attendance tracking
+* On-device ML
+
+</td>
+
+<td width="50%" valign="top">
+
+### 💬 Chatting App
+
+**Flutter · Firebase · GetX**
+
+Real-time messaging application with secure authentication.
+
+**Features**
+
+* Real-time messaging
+* Secure authentication
+* Firebase
+* GetX state management
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### ✅ Task Manager
+
+**Flutter · GetX · REST API**
+
+Simple productivity application for managing and tracking tasks.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📅 Event Reminder App
+
+**Flutter · Notifications**
+
+Event scheduling and reminder application.
+
+**Features**
+
+* Custom reminders
+* Local notifications
+* Recurring alerts
+* Event scheduling
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+### Software Engineer — Softflame Venture LLC
+
+`Jan 2026 – Present · Remote · Michigan, USA`
+
+Working on scalable Flutter applications, backend integration, payment systems, AI-powered functionality, RBAC and application architecture.
+
+### Software Engineer — BDStall.com LTD
+
+`Jan 2025 – Dec 2025 · Dhaka, Bangladesh`
+
+Worked on a large-scale eCommerce application, improving performance, stability, integrations and user experience.
+
+### Software Engineer — SMUCT
+
+`Jul 2024 – Dec 2024 · Dhaka, Bangladesh`
+
+###

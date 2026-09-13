@@ -46,7 +46,7 @@
 
 ## 🧑‍💻 About Me
 
-Software Engineer specializing in **Flutter** with 2+ years of experience building scalable and feature-rich mobile applications.
+Software Engineer specializing in **Flutter** with 3+ years of experience building scalable and feature-rich mobile applications.
 
 Focused on **clean architecture, state management, REST API integration, Firebase, payment systems, backend development, and performance optimization**.
 
